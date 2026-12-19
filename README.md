@@ -3,22 +3,36 @@
 **Ask any year — see China and the wider world side by side at the same moment.**
 **问任意年份——看同一时刻的中国与世界并排对照。**
 
-An Agentverse hosted agent (Agent Chat Protocol) built for the Merry Shipmas
-hackathon, Fetch.ai track. The whole job completes inside the ASI:One
-conversation: parse the year/event → search an embedded node database →
-align China/World periods → compute the year's position on a logarithmic
-timeline spanning 300,000 years → return a structured contrast answer.
-A link to the companion timeline web app is included as a deep-dive.
+Tongqi （同期， "the same period") is an interactive web timeline built for the
+Merry Shipmas hackathon (Open build track). History is usually taught in
+separate silos — Chinese history in one book, world history in another — so
+the same year rarely appears in both. Tongqi puts them on one logarithmic
+axis spanning 300,000 years: search a year or an event (618, 221 BCE,
+Confucius) and China and the wider world appear side by side, with dynasty
+duration bars and a "preservation bias" note on what survives in the record
+versus what actually existed. Deep links (`?year=618`, `?year=-221`) open the
+exact year being discussed.
 
-为 Merry Shipmas 黑客松 Fetch.ai 赛道开发的 Agentverse 托管智能体
-（Agent Chat Protocol）。主流程在 ASI:One 对话内完整完成：
-解析年份/事件 → 检索内嵌节点库 → 中/外时段对齐 → 计算该年在
-30 万年对数时间轴上的位置 → 返回结构化对照答案；
-年表网页链接作为延伸阅读附在末尾。
+「同期」是为 Merry Shipmas 黑客松（Open build 赛道）开发的交互式网页年表。
+中国史与世界史通常分开讲授，同一个年份很少同框；同期把两者放到一条跨越
+30 万年的对数轴上：搜年份或事件（618、公元前221年、孔子），中国与世界
+并排呈现，附朝代时长条与「保存偏差」一节（留存下来的 ≠ 当时存在的）。
+深链（`?year=618`、`?year=-221`）可直接打开所讨论的年份。
 
-- Agent: **Tongqi Timeline 同期年表** · handle `@tongqi-timeline`
+- Web app 网页版：https://muse.ai/s/tong-qi-zhong-xi-dui-zhao-nian-biao-xed79bjxsxdxyxfxa/CNoBbRVWZVvWV6-uaWVh5zwYGrik8kIX7YBJZilVbRc
+- Agent 智能体：**Tongqi Timeline 同期年表** · handle `@tongqi-timeline`
 - Address: `agent1q27xk2fqd2svpv9n48kfvz08v7lsw3s58cxeam0yavnjw973txsa5wk2ge8`
 - Profile: https://agentverse.ai/agents/details/agent1q27xk2fqd2svpv9n48kfvz08v7lsw3s58cxeam0yavnjw973txsa5wk2ge8/profile
+
+> Status note (Dec 19): the Agentverse agent is deployed and discoverable in
+> ASI:One, and its logic passes 20 local tests, but conversational replies in
+> ASI:One were not yet working at submission time (messages are read, no
+> reply text). The web timeline above is the primary submitted product; the
+> agent code in this repo is the companion implementation.
+>
+> 现状说明（12月19日）：智能体已部署、在 ASI:One 可搜到，逻辑层本地测试
+> 20/20；但提交时 ASI:One 对话回复尚未打通（消息已读、无回复正文）。
+> 本次提交的主产品是上面的网页年表，仓库中的智能体代码为配套实现。
 
 ## What you can ask / 示例问法
 
